@@ -1,0 +1,28 @@
+>> orca_plot file.densities
+
+>> orca_plot file.gbw -i
+
+Files required: file.cube, file.esp.cube
+
+Step 1 (cube, electron density):
+
+Select option (1) Enter type of plot
+Select (2) electron density, any (Y)
+Select (4) Enter number of grid intervals
+Enter NGRID 100
+Select (11) Generate the plot
+
+Then electrostatic potential cube (esp.cube):
+
+Select option (1) Enter the type of plot
+Then select (43) Electrostatic potential
+Then select the .SCF file
+Select option (11) to generate the plot
+
+Step 4 (potential at points):
+
+>> orca_vpot file.gbw file.scfp file.vpot.xyz file.vpot.out
+
+step5 (Final Analysis)
+
+>>  python run_multiwfn.py lig.out --multiwfn "D:/ORCA/multiwfn/multiwfn/Multiwfn.exe"
